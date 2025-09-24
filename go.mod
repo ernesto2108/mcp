@@ -1,0 +1,13 @@
+module github.com/ernesto2108/mcp
+
+go 1.25.0
+
+require (
+	github.com/confluentinc/confluent-kafka-go/v2 v2.11.1
+	github.com/modelcontextprotocol/go-sdk v0.5.0
+)
+
+require (
+	github.com/google/jsonschema-go v0.2.3 // indirect
+	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
+)
